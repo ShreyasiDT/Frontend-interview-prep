@@ -1,0 +1,15 @@
+Relevant but not that important stuffs:
+1) RAFCE : React Arrow Function Component Export
+  - This is basically a "React productivity acryonym" used to get a react arrow function snippet/ boiler plate
+  - This gives us a react arrow function along with the import and export of the function
+  /////////////
+  import React from 'react'
+
+const ComponentName = () => {
+  return (
+    <div>ComponentName</div>
+  )
+}
+
+export default ComponentName
+//////////////
